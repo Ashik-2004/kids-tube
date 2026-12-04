@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "version": "1.0.0",
+    "language": "en",
+    "description": "Explicit blocklist of banned channels, content types, and keywords enforced at build time and runtime."
+  },
+  "blockedChannels": [
+    "Cocomelon",
+    "Pinkfong",
+    "ChuChu TV",
+    "Blippi",
+    "Ryan's World",
+    "Kids Diana Show",
+    "Vlad and Niki",
+    "Like Nastya"
+  ],
+  "blockedChannelAliases": [
+    "Cocomelon - Nursery Rhymes",
+    "CoComelon",
+    "Moonbug Kids",
+    "Pinkfong Baby Shark",
+    "ChuChuTV",
+    "Blippi - Educational Videos for Kids",
+    "Blippi Toys",
+    "Ryan ToysReview",
+    "Ryans World",
+    "Diana and Roma",
+    "Vlad & Niki",
+    "Like Nastya Show",
+    "Like Nastya Vlog"
+  ],
+  "bannedTerms": [
+    "AI slop",
+    "brainrot",
+    "#shorts",
+    "Shorts",
+    "toy unboxing",
+    "unboxing",
+    "surprise eggs",
+    "skibidi",
+    "elsagate"
+  ],
+  "bannedUrlPatterns": [
+    "/shorts/",
+    "youtube.com/shorts"
+  ],
+  "rules": {
+    "minDurationSeconds": 65,
+    "blockShorts": true,
+    "englishOnly": true,
+    "allowlistOnly": true
+  }
+}

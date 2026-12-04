@@ -1,0 +1,13 @@
+name = "kids-tube"
+compatibility_date = "2026-01-01"
+pages_build_output_dir = "dist"
+
+# Cloudflare D1 Database Binding
+# Run: npx wrangler d1 create kids-tube-db
+# Then paste the returned database_id below and run:
+#   npx wrangler d1 migrations apply kids-tube-db --remote
+[[d1_databases]]
+binding = "DB"
+database_name = "kids-tube-db"
+migrations_dir = "migrations"
+# database_id = "<PASTE_YOUR_D1_DATABASE_ID>"

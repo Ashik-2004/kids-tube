@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Kids.tube — Safe Videos for Kids</title>
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body data-clarity-mask="true">
+  <div id="app" data-age-mode="6-10" data-clarity-mask="true">
+    <header class="site-header" role="banner">
+      <div class="header-inner">
+        <a href="#top" id="brand-logo" class="brand-logo" aria-label="Kids.tube Home"></a>
+
+        <form id="search-form" class="search-form" role="search" autocomplete="off" data-clarity-mask="true">
+          <label for="search-input" class="visually-hidden">Search safe videos</label>
+          <input
+            id="search-input"
+            class="search-input"
+            type="search"
+            name="q"
+            placeholder="Search safe videos &amp; channels..."
+            maxlength="80"
+            aria-label="Search safe videos"
+            data-clarity-mask="true"
+          >
+          <button type="submit" class="search-submit-btn" aria-label="Search">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2.6"/>
+              <path d="M16.5 16.5L21 21" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+            </svg>
+          </button>
+        </form>
+
+        <div class="header-actions">
+          <button
+            id="age-pill-btn"
+            type="button"
+            class="age-pill-btn"
+            aria-label="Switch age mode"
+          >
+            Ages 6–10
+          </button>
+
+          <button
+            id="parent-lock-btn"
+            type="button"
+            class="parent-lock-btn"
+            aria-label="Parent Controls"
+            title="Parent Controls"
+          >
+            <svg class="lock-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <rect x="4" y="10" width="16" height="11" rx="3.5" fill="currentColor"/>
+              <path d="M8 10V7a4 4 0 0 1 8 0v3" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+              <circle cx="12" cy="15.5" r="1.6" fill="#FFFFFF"/>
+            </svg>
+            <span class="parent-lock-label">Parents</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <nav class="category-nav" aria-label="Video categories">
+      <div id="category-bar" class="category-bar" data-clarity-mask="true"></div>
+    </nav>
+
+    <main id="top" class="main-content" role="main" data-clarity-mask="true">
+      <p id="child-greeting" class="child-greeting" data-clarity-mask="true" hidden></p>
+      <div class="section-header">
+        <h1 id="recommended-heading" class="recommended-heading" data-clarity-mask="true">Recommended</h1>
+      </div>
+      <section aria-label="Safe videos">
+        <div id="video-grid" class="video-grid" data-clarity-mask="true"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer" data-clarity-mask="true">
+      <p class="footer-note">
+        Kids.tube &bull; Curated allow-list only &bull; No ads, no Shorts, no comments, no tracking &bull;
+        <a href="privacy/" class="footer-link">Privacy Policy</a>
+      </p>
+    </footer>
+
+    <div
+      id="player-modal"
+      class="modal player-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Video Player"
+      data-clarity-mask="true"
+      hidden
+    ></div>
+
+    <div
+      id="report-modal"
+      class="modal report-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Report a video"
+      data-clarity-mask="true"
+      hidden
+    ></div>
+
+    <div
+      id="parent-modal"
+      class="modal parent-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Parent Controls"
+      data-clarity-mask="true"
+      hidden
+    ></div>
+
+    <div
+      id="onboarding-modal"
+      class="modal onboarding-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Welcome to Kids.tube"
+      data-clarity-mask="true"
+      hidden
+    ></div>
+  </div>
+
+  <script type="module" src="src/app.js"></script>
+</body>
+</html>

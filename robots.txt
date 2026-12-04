@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kids-tube-apk.pages.dev/sitemap.xml
